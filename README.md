@@ -1,5 +1,7 @@
 # Wallace Luz — Site Institucional
 
+Meu site e portfólio: HTML, CSS e JavaScript com acessibilidade, responsividade e base preparada para backend e captação de leads.
+
 Site institucional desenvolvido com HTML, CSS e JavaScript puros, com foco em semântica, acessibilidade, organização de código e boas práticas de desenvolvimento web.
 
 O projeto funciona como base evolutiva para apresentação profissional, aprendizado contínuo e construção de um produto real, com integração progressiva entre frontend e backend.
